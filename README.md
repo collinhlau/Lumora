@@ -6,7 +6,7 @@ Your books live on your own disk, your notes on your own machine. No sign-in, no
 
 <p>
   <img alt="platform" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows-2f5fd0">
-  <img alt="version" src="https://img.shields.io/badge/version-0.3.2-a8612f">
+  <img alt="version" src="https://img.shields.io/badge/version-0.3.3-a8612f">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-6d6860">
   <img alt="privacy" src="https://img.shields.io/badge/telemetry-none-2f8a5b">
 </p>
@@ -21,9 +21,9 @@ Pick the installer for your platform from [**Releases**](https://github.com/coll
 
 | Platform | File | Notes |
 |---|---|---|
-| macOS (Apple Silicon) | `Lumora-0.3.2-arm64.dmg` | Drag into Applications |
-| Windows 10 / 11 · 64-bit | `Lumora-0.3.2-x64-setup.exe` | Installer |
-| Windows 10 / 11 · 32-bit | `Lumora-0.3.2-ia32-setup.exe` | For older machines |
+| macOS (Apple Silicon) | `Lumora-0.3.3-arm64.dmg` | Drag into Applications |
+| Windows 10 / 11 · 64-bit | `Lumora-0.3.3-x64-setup.exe` | Installer |
+| Windows 10 / 11 · 32-bit | `Lumora-0.3.3-ia32-setup.exe` | For older machines |
 
 > These are the only two platforms: macOS is Apple Silicon native (no Intel build), Windows is 10 / 11. Windows 7 / 8 is no longer supported.
 
@@ -35,7 +35,7 @@ Most reading software assumes you will sign up for an account and upload your li
 
 - It never moves, renames, or copies your books. The shelf reads from wherever the files already sit.
 - Library, reading position, annotations, and voice preferences all stay on this machine. There is no account system and no telemetry.
-- Exactly two things can reach the network, and both point at addresses you supply: a translation endpoint and an update manifest. Leave them blank and it never goes online.
+- Exactly two things can reach the network: a translation endpoint and an update manifest. Both stay silent unless you act — the translation endpoint is whatever you type in, and the background update check only runs once you have set an update URL. Pressing **Check for updates** with the field empty falls back to this project's own release manifest.
 
 ## What it does
 
@@ -45,7 +45,7 @@ Most reading software assumes you will sign up for an account and upload your li
 - **A position that survives**: close the app and reopen it, and you land on the same paragraph. Positions are stored as character offsets, so changing the font size, switching between single- and two-page layout, or resizing the window never drops you in the wrong place.
 - **Four paper tones**: light, sepia, eye-care green, and dark. The whole interface shifts with the page, not just the text.
 - **Two interface languages**: English and 简体中文, switchable in Settings. On first launch it follows your system language and remembers what you pick; the native menu and system dialogs switch with it.
-- **Annotations**: select to highlight, attach a note, browse them grouped by chapter in the side panel, export to Markdown with backlinks.
+- **Annotations**: select to highlight, attach a note, browse them grouped by chapter in the side panel, export to Markdown with backlinks. Works in EPUB and PDF alike; in PDF a highlight is stored as page-relative rectangles, so it stays on the words when you zoom or resize.
 - **Read aloud**: system voices, chapter-long playback, the current sentence highlighted as it is spoken, automatic page and chapter turns, adjustable rate and voice.
 
 ![Reading with read-aloud](images/reader.jpg)

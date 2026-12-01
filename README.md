@@ -6,7 +6,7 @@ Your books live on your own disk, your notes on your own machine. No sign-in, no
 
 <p>
   <img alt="platform" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows-2f5fd0">
-  <img alt="version" src="https://img.shields.io/badge/version-0.3.3-a8612f">
+  <img alt="version" src="https://img.shields.io/badge/version-0.3.4-a8612f">
   <img alt="license" src="https://img.shields.io/badge/license-MIT-6d6860">
   <img alt="privacy" src="https://img.shields.io/badge/telemetry-none-2f8a5b">
 </p>
@@ -21,9 +21,9 @@ Pick the installer for your platform from [**Releases**](https://github.com/coll
 
 | Platform | File | Notes |
 |---|---|---|
-| macOS (Apple Silicon) | `Lumora-0.3.3-arm64.dmg` | Drag into Applications |
-| Windows 10 / 11 · 64-bit | `Lumora-0.3.3-x64-setup.exe` | Installer |
-| Windows 10 / 11 · 32-bit | `Lumora-0.3.3-ia32-setup.exe` | For older machines |
+| macOS (Apple Silicon) | `Lumora-0.3.4-arm64.dmg` | Drag into Applications |
+| Windows 10 / 11 · 64-bit | `Lumora-0.3.4-x64-setup.exe` | Installer |
+| Windows 10 / 11 · 32-bit | `Lumora-0.3.4-ia32-setup.exe` | For older machines |
 
 > These are the only two platforms: macOS is Apple Silicon native (no Intel build), Windows is 10 / 11. Windows 7 / 8 is no longer supported.
 
@@ -46,6 +46,7 @@ Most reading software assumes you will sign up for an account and upload your li
 - **Four paper tones**: light, sepia, eye-care green, and dark. The whole interface shifts with the page, not just the text.
 - **Two interface languages**: English and 简体中文, switchable in Settings. On first launch it follows your system language and remembers what you pick; the native menu and system dialogs switch with it.
 - **Annotations**: select to highlight, attach a note, browse them grouped by chapter in the side panel, export to Markdown with backlinks. Works in EPUB and PDF alike; in PDF a highlight is stored as page-relative rectangles, so it stays on the words when you zoom or resize.
+- **Export the whole shelf**: write every annotation out as Markdown in one go — a file per book, an index page, and a JSON copy for other tools. Choose the whole library, the current filter, or one group. Chapter names stay as the author wrote them, and nothing is ever written into a folder that already exists.
 - **Read aloud**: system voices, chapter-long playback, the current sentence highlighted as it is spoken, automatic page and chapter turns, adjustable rate and voice.
 
 ![Reading with read-aloud](images/reader.jpg)
